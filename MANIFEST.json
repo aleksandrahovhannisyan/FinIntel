@@ -1,0 +1,210 @@
+{
+  "notebooks/01_Data_Collection.ipynb": {
+    "bytes": 37977,
+    "sha256": "dac1dff39130c10f602e17688fc57f3517bf31a224afad2d5e09144020ecc9af"
+  },
+  "notebooks/02_Data_Cleaning_and_EDA.ipynb": {
+    "bytes": 18527,
+    "sha256": "a45f939f0ffdd6b7491d701a9020862f9d70d881320c5590bf316bf9fde0eb3e"
+  },
+  "notebooks/03_Machine_Learning.ipynb": {
+    "bytes": 28058,
+    "sha256": "222516f98b1247e38b36bf6cac9a5a7e3da1f821512a23b52ef21b2255711046"
+  },
+  "notebooks/04_Model_Diagnostics_and_Optimization.ipynb": {
+    "bytes": 19481,
+    "sha256": "8e70cedb57839e06921aaafc092cdca3fe7ade56d3298b338a354ffa4dc9aaae"
+  },
+  "notebooks/05_Final_Dashboard_and_Interpretation.ipynb": {
+    "bytes": 29293,
+    "sha256": "b6c7c0b3328ff34c4da6f4782e846ca83a32cf9d4f1051222cde839555e279e3"
+  },
+  "notebooks/06_Model_Inference.ipynb": {
+    "bytes": 11923,
+    "sha256": "7f8bfa490c1a6801dcd39d274449ba7f5b9621de3baea530aa46f7676a7f47d7"
+  },
+  "docs/FinIntel_Project_Report.md": {
+    "bytes": 16705,
+    "sha256": "f36944d22cf766d3f1db7baabb4e42284cdf8cc5bbc7aad39ba249eb3981f403"
+  },
+  ".gitignore": {
+    "bytes": 343,
+    "sha256": "3e42e91f80f3c7add379f1ac131cbdc01419ab73b9f0509d9dbbf6699dde42e5"
+  },
+  "README.md": {
+    "bytes": 3877,
+    "sha256": "4b45f3a87f42e7f5f0b7401a1fb9fff6d6d3010b724d30c6c035f8ca569bf10b"
+  },
+  "data/README.md": {
+    "bytes": 407,
+    "sha256": "b4fa6d0cb4195949eb0be1ebb3a11e3aa4ed09e09a493c6e116c6d3b763a9078"
+  },
+  "requirements.txt": {
+    "bytes": 206,
+    "sha256": "49b09cc2ce47d3504a8c46044f282c72f75a880c32b34f8e0b33d36ef7bcda1c"
+  },
+  "environment.json": {
+    "bytes": 526,
+    "sha256": "d36a83397a8904ee1fca79fb22a50b8984e10d5c4ccd688d75e5b7d63f222d23"
+  },
+  "data/corporate_financial_raw.csv": {
+    "bytes": 5310085,
+    "sha256": "e29ef3749f04d3ccf5c991814c2d91ecf8b7849c9c355a12693a469e82e26759"
+  },
+  "phase_02_outputs/financial_clean_panel.csv": {
+    "bytes": 7479157,
+    "sha256": "8fb83ec003fbf76e995e2da65983b4f2680b595abb7dc52b92102972d6516114"
+  },
+  "phase_02_outputs/financial_labeled_panel.csv": {
+    "bytes": 4140313,
+    "sha256": "b343de63e5149d2071dc9665ef74519bae2bd2073237788536447f556a91b607"
+  },
+  "phase_02_outputs/feature_allowlist.json": {
+    "bytes": 312,
+    "sha256": "b69e1657fa675f76a6ee89ce2630b36712afcefab9aee54cb2aa1eed43c06e17"
+  },
+  "phase_02_outputs/phase_02_summary.json": {
+    "bytes": 255,
+    "sha256": "a3ed134765876250c7fa0daa964f2d74a540fe68e5cb1b59e68eb411c99bd2f1"
+  },
+  "phase_02_outputs/financial_quality_report.csv": {
+    "bytes": 828,
+    "sha256": "01bbd9c02d66add91f90cf0693173c006b94ea38bfd9a6b2c3e387c0d3f508ba"
+  },
+  "phase_02_outputs/financial_review_flags.csv": {
+    "bytes": 620785,
+    "sha256": "c5c421623162b2325fa608aae4b012d82c0efad0fae782bf2ff17f6aedd1041f"
+  },
+  "phase_02_outputs/quarantined_rows.csv": {
+    "bytes": 945,
+    "sha256": "c64cbffcc5aaac8cd48981b8270b983bf2e221e337caa5eb0acd9f87e3a5f30b"
+  },
+  "phase_03_outputs/regression_validation.csv": {
+    "bytes": 2111,
+    "sha256": "6773e9f7559856c44793928ee880caed8f732c7f863df647a6eeccbeb6146191"
+  },
+  "phase_03_outputs/classification_validation.csv": {
+    "bytes": 2562,
+    "sha256": "0743fffd104df9cb1b97db7b03cd6f3fef7fe24c41bdf8f1d213a07e0ff36b13"
+  },
+  "phase_03_outputs/regression_test_metrics.csv": {
+    "bytes": 346,
+    "sha256": "e0e3805ce9f6c009af118572916214a211c8daea6e565e95fac6cafed66d1180"
+  },
+  "phase_03_outputs/classification_test_metrics.csv": {
+    "bytes": 468,
+    "sha256": "bd7be4357b03ccb592b327bb3c608dd96e22017c05d0b4d945741f5afe160893"
+  },
+  "phase_03_outputs/phase_03_summary.json": {
+    "bytes": 1736,
+    "sha256": "0929130845f3e0ebb05fcbddb52807511cb0a87a095e369e452a2543b5d43c2d"
+  },
+  "phase_03_outputs/test_predictions.csv": {
+    "bytes": 88084,
+    "sha256": "6b95ff8f609e4d97f72bef47056066c7fb3d1c57aadfa0fe6f47e50dd446576a"
+  },
+  "phase_03_outputs/test_subgroups.csv": {
+    "bytes": 982,
+    "sha256": "f14b1c8d51f55fc8c0b987501263bcdf44d24797e1d1814ce32666b85bb59c50"
+  },
+  "phase_03_outputs/clustering_comparison.csv": {
+    "bytes": 599,
+    "sha256": "0ceb9983584ff10dc88c9dab723875f03e1189fef61386acbaa6f132e4bfce82"
+  },
+  "phase_03_outputs/historical_company_profiles.csv": {
+    "bytes": 116034,
+    "sha256": "95df75a596115dff02d335e6d7348010561143f768c005c04f5b25e4c0c8f602"
+  },
+  "phase_03_outputs/validation_feature_importance.csv": {
+    "bytes": 2291,
+    "sha256": "5f1afe79463e03163a6518c4caf3bd93fb0fa8ae4caa5636fcdcc31396b50dee"
+  },
+  "phase_03_outputs/best_learned_regression.joblib": {
+    "bytes": 85561,
+    "sha256": "665c54c6939ab95f71ef86c8f7db156b2b6f7cc3b8190b8f5eaa3c3e83e7544d"
+  },
+  "phase_03_outputs/best_learned_classification.joblib": {
+    "bytes": 3120530,
+    "sha256": "6e98d7c4656c3c3f5a6652caf8bd8fc0d4d86e44e0b14647ff370fcf3b96e0fb"
+  },
+  "phase_04_outputs/phase_04_summary.json": {
+    "bytes": 827,
+    "sha256": "f2dc89c6c55c578f5c4ed93b6d7ea43f7869bfeff4aa3dbd13da4473e3cc6104"
+  },
+  "phase_04_outputs/walk_forward_model_comparison.csv": {
+    "bytes": 2810,
+    "sha256": "5d87c84f30645b85543536bb0500116c905793cb94b0dcba1bb57891a7a96dd5"
+  },
+  "phase_04_outputs/walk_forward_fold_metrics.csv": {
+    "bytes": 12465,
+    "sha256": "b3438b2ed72459562c99d9fe3272149d5c875a566ff7bb93eeef15206c9b91f2"
+  },
+  "phase_04_outputs/walk_forward_predictions.csv": {
+    "bytes": 2779007,
+    "sha256": "358e6eda34db9288114e83ea78af756f23306cc5223ba34a3569d0435dbe83fb"
+  },
+  "phase_04_outputs/historical_target_audit.csv": {
+    "bytes": 30551,
+    "sha256": "fcea61b97aeb11e3d545d374d4049183942ebd58df7f53d64b0216ae3f34d4eb"
+  },
+  "phase_04_outputs/largest_historical_errors.csv": {
+    "bytes": 4612,
+    "sha256": "c44a40c8918cb0fb0d9e8adbcd90a0d7bd975ec40b4dfefab9087fe76641cbbc"
+  },
+  "phase_04_outputs/candidate_target_revenue_growth_next.joblib": {
+    "bytes": 124875,
+    "sha256": "f1dca14f009043d46ff9d05ce25b59b08f986ad2df45fb7f019fb95757f291a2"
+  },
+  "phase_04_outputs/candidate_target_symmetric_growth.joblib": {
+    "bytes": 121533,
+    "sha256": "1c66a0c797ba96ae2f0dbd0b5afc5900b0f660cf7a9fd34ee186620a24242931"
+  },
+  "phase_04_outputs/candidate_target_revenue_decline_next.joblib": {
+    "bytes": 56378,
+    "sha256": "57fd655f8d933ac2d5a501a7bd71d67fb7e06d98aad573350d7d47910e0e7724"
+  },
+  "phase_05_outputs/Corporate_Financial_Intelligence_Dashboard.html": {
+    "bytes": 2638763,
+    "sha256": "ce2726b54fdf87a7c89e5410b543bc109efe2b50f5d8d1892390d1db6970866c"
+  },
+  "phase_03_outputs/selected_regression.joblib": {
+    "bytes": 85561,
+    "sha256": "665c54c6939ab95f71ef86c8f7db156b2b6f7cc3b8190b8f5eaa3c3e83e7544d"
+  },
+  "phase_06_outputs/320193_2025-09-27_inference.json": {
+    "bytes": 867,
+    "sha256": "e81032b4aac9c13f06dc61778f84827dc9b2c01c4a53948b4730f897f6354146"
+  },
+  "phase_06_outputs/320193_2025-09-27_inference.csv": {
+    "bytes": 554,
+    "sha256": "3debe82870be9a632882950bd1b715a55c00f9d7c1d66c9da947b41a6455f5cb"
+  },
+  "data/raw_sample/raw_html/000032019324000123.html.gz": {
+    "bytes": 107128,
+    "sha256": "15a59b3a4ba03b3c18b91e9f218c487fd7d9ee64082c1986cef24986762f4a23"
+  },
+  "data/raw_sample/raw_facts/000032019324000123.csv.gz": {
+    "bytes": 19234,
+    "sha256": "eb1b47da30d6bfc427e38e815e8a339b02f167a016f0fb6d0048718613e2bab2"
+  },
+  "data/raw_sample/extracted_reports/000032019324000123.json": {
+    "bytes": 2048,
+    "sha256": "e0f2627e4615da45fb7d87815788389adac045b8886d28a7f90c908c1e8cb0c9"
+  },
+  "data/raw_sample/raw_html/000032019325000079.html.gz": {
+    "bytes": 107751,
+    "sha256": "28fda976f3c77d011279fc111f583855acc614c446e8b4fcb5b2d1b9b38f588e"
+  },
+  "data/raw_sample/raw_facts/000032019325000079.csv.gz": {
+    "bytes": 19172,
+    "sha256": "181bcbe0259a812831a3f1cf07fb8167d86ee915b1cbd0b561d82eac0b3f22b1"
+  },
+  "data/raw_sample/extracted_reports/000032019325000079.json": {
+    "bytes": 2050,
+    "sha256": "56d794a94c958dbd73431e8f043e0def177980428a17c8662db7d00650f45023"
+  },
+  "data/raw_sample/README.md": {
+    "bytes": 158,
+    "sha256": "ee4a7cb386fd0030ea641ed5fbdf3e6d5ad08b059734f3d682693213e9ed7f1b"
+  }
+}

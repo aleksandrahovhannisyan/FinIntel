@@ -1,0 +1,14 @@
+{
+  "clean_rows": 7470,
+  "companies": 1423,
+  "labeled_rows": 3808,
+  "labeled_companies": 1039,
+  "quarantined_rows": 0,
+  "review_flagged_rows": 648,
+  "split_counts": {
+    "purged": 1618,
+    "validation": 929,
+    "test": 730,
+    "train": 531
+  }
+}

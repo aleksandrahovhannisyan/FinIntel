@@ -1,0 +1,32 @@
+task,model,total_n,weighted,folds,weighted_score
+target_revenue_decline_next,ExtraTrees extended,1042,497.5170032178118,3,0.47746353475797676
+target_revenue_decline_next,ExtraTrees original,1042,467.4663290791865,3,0.4486241161988354
+target_revenue_decline_next,HistGradient extended,1042,484.26892432836337,3,0.4647494475320186
+target_revenue_decline_next,HistGradient original,1042,452.2392827998219,3,0.4340108280228617
+target_revenue_decline_next,Logistic extended,1042,547.7377262705394,3,0.5256600060177922
+target_revenue_decline_next,Logistic original,1042,461.99155725221806,3,0.44337001655683117
+target_revenue_decline_next,Persistence baseline,1042,511.6295782372054,3,0.49100727278042744
+target_revenue_decline_next,Prior baseline,1042,440.0,3,0.42226487523992323
+target_revenue_decline_next,XGBoost extended,1042,493.9557468078138,3,0.4740458222723741
+target_revenue_growth_next,ExtraTrees extended,1042,1978.8440124154517,3,1.8990825455042724
+target_revenue_growth_next,ExtraTrees original,1042,1989.1095278914365,3,1.908934287803682
+target_revenue_growth_next,Median baseline,1042,1945.7498857751775,3,1.8673223471930687
+target_revenue_growth_next,Persistence baseline,1042,5144.936811708838,3,4.937559320258002
+target_revenue_growth_next,Quantile boosting extended,1042,1942.8798579998702,3,1.8645680019192612
+target_revenue_growth_next,Quantile boosting original,1042,1953.9366194964118,3,1.8751790974053857
+target_revenue_growth_next,Ridge extended,1042,2046.4308656320763,3,1.9639451685528564
+target_revenue_growth_next,Ridge original,1042,2031.434680445681,3,1.9495534361282927
+target_revenue_growth_next,SVR extended,1042,1950.927519102662,3,1.8722912851273148
+target_revenue_growth_next,SVR original,1042,1957.636087105341,3,1.8787294501970642
+target_revenue_growth_next,XGBoost extended,1042,2003.6013470392086,3,1.922841983722849
+target_symmetric_growth,ExtraTrees extended,1042,278.7314681520222,3,0.26749661051057794
+target_symmetric_growth,ExtraTrees original,1042,287.51783305905116,3,0.2759288225134848
+target_symmetric_growth,Median baseline,1042,280.5091108782889,3,0.2692026016106419
+target_symmetric_growth,Persistence baseline,1042,340.8513175199195,3,0.3271125887907097
+target_symmetric_growth,Quantile boosting extended,1042,277.2545405997635,3,0.2660792136274122
+target_symmetric_growth,Quantile boosting original,1042,282.846025008972,3,0.27144532150573125
+target_symmetric_growth,Ridge extended,1042,288.5976908305902,3,0.2769651543479752
+target_symmetric_growth,Ridge original,1042,292.1720459286912,3,0.28039543755152707
+target_symmetric_growth,SVR extended,1042,283.76600229503555,3,0.2723282171737385
+target_symmetric_growth,SVR original,1042,289.4431091755216,3,0.27777649632967527
+target_symmetric_growth,XGBoost extended,1042,286.5895557511293,3,0.2750379613734446

@@ -1,0 +1,23 @@
+{
+  "ticker": "AAPL",
+  "company": "Apple Inc.",
+  "cik": "320193",
+  "fiscal_period_end": "2025-09-27",
+  "source_filing_date": "2025-10-31",
+  "requested_as_of": "2026-12-16",
+  "model_training_cutoff": "2025-01-01",
+  "current_revenue_usd": 416161000000.0,
+  "predicted_ordinary_growth_fraction": 0.033739107352338295,
+  "predicted_symmetric_growth": 0.028741007940131635,
+  "decline_score_uncalibrated": 0.17833105026603827,
+  "illustrative_decline_label": 0,
+  "review_flag": false,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+  "inference_seconds": 0.10356115900003715,
+  "models": {
+    "target_revenue_growth_next": "Quantile boosting extended",
+    "target_symmetric_growth": "Quantile boosting extended",
+    "target_revenue_decline_next": "Logistic extended"
+  },
+  "fresh_test_evaluated": false
+}

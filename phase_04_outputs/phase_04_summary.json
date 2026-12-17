@@ -1,0 +1,28 @@
+{
+  "historical_development_rows": 2112,
+  "historical_companies": 940,
+  "original_features": 16,
+  "extended_numeric_features": 38,
+  "walk_forward_folds": 3,
+  "selected_by_development": {
+    "target_revenue_growth_next": "Quantile boosting extended",
+    "target_symmetric_growth": "Quantile boosting extended",
+    "target_revenue_decline_next": "Logistic extended"
+  },
+  "best_learned": {
+    "target_revenue_growth_next": "Quantile boosting extended",
+    "target_symmetric_growth": "Quantile boosting extended",
+    "target_revenue_decline_next": "Logistic extended"
+  },
+  "top_1pct_error_share": 0.8584700095100449,
+  "ordinary_prediction_bounds": [
+    -0.9865618465225416,
+    9.238259205341642
+  ],
+  "symmetric_prediction_bounds": [
+    -2,
+    2
+  ],
+  "cutoff": "2025-01-01",
+  "fresh_test_evaluated": false
+}

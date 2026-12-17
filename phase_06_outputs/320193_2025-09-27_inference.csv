@@ -1,0 +1,2 @@
+ticker,company,cik,fiscal_period_end,source_filing_date,requested_as_of,model_training_cutoff,current_revenue_usd,predicted_ordinary_growth_fraction,predicted_symmetric_growth,decline_score_uncalibrated,illustrative_decline_label,review_flag,source_url,inference_seconds,fresh_test_evaluated
+AAPL,Apple Inc.,320193,2025-09-27,2025-10-31,2026-12-16,2025-01-01,416161000000.0,0.033739107352338295,0.028741007940131635,0.17833105026603827,0,False,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm,0.10356115900003715,False

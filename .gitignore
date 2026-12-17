@@ -1,0 +1,19 @@
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+# Full scraped archives and temporary runtime files
+/raw_html/
+/raw_facts/
+/extracted_reports/
+/collection.jsonl
+/metadata/
+/data/full_raw_archive/
+*.tmp
+# Selected samples and serialized models are deliberately included.

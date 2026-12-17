@@ -1,0 +1,63 @@
+{
+  "initial_train": 531,
+  "validation": 929,
+  "final_refit": 2112,
+  "test": 730,
+  "selected_regression": "Gradient boosting depth=2",
+  "selected_classification": "Persistence baseline",
+  "best_learned_regression": "Gradient boosting depth=2",
+  "best_learned_classification": "Extra trees leaf=5",
+  "test_learned_regression": {
+    "MAE": 1.6116154221247205,
+    "MedianAE": 0.12057022008621371,
+    "RMSE": 16.655722492474524,
+    "R2": -5.477520920862795
+  },
+  "test_learned_classification": {
+    "AP": 0.4988301124515909,
+    "ROC_AUC": 0.6320488979905688,
+    "Accuracy": 0.6123287671232877,
+    "Balanced_accuracy": 0.6081766039749232,
+    "Precision": 0.5089820359281437,
+    "Recall": 0.5882352941176471,
+    "F1": 0.5457463884430177
+  },
+  "test_regression": {
+    "MAE": 1.6116154221247205,
+    "MedianAE": 0.12057022008621371,
+    "RMSE": 16.655722492474524,
+    "R2": -5.477520920862795
+  },
+  "test_classification": {
+    "AP": 0.4884064784286788,
+    "ROC_AUC": 0.6381925319147266,
+    "Accuracy": 0.6493150684931507,
+    "Balanced_accuracy": 0.6381925319147266,
+    "Precision": 0.5540983606557377,
+    "Recall": 0.5847750865051903,
+    "F1": 0.569023569023569
+  },
+  "feature_allowlist": [
+    "net_margin",
+    "operating_margin",
+    "gross_margin",
+    "roa_end",
+    "roe_end",
+    "liabilities_to_assets",
+    "current_ratio",
+    "cash_to_assets",
+    "ocf_margin",
+    "capex_to_revenue",
+    "rd_to_revenue",
+    "asset_turnover_end",
+    "log_assets",
+    "log_revenue",
+    "free_cash_flow",
+    "revenue_growth_current"
+  ],
+  "selected_clustering": "KMeans k=2",
+  "historical_profile_companies": 1307,
+  "test_cutoff": "2025-01-01",
+  "classification_threshold": 0.5,
+  "sklearn_version": "1.6.1"
+}
